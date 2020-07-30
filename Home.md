@@ -1,6 +1,11 @@
 # Welcome to the helPES wiki!
 
 ### Usage:
+
+helPES setup on Youtube:
+
+[![helPES setup video](https://img.youtube.com/vi/1aa6YVsSKeM/0.jpg)](https://www.youtube.com/watch?v=1aa6YVsSKeM)
+
 ![helPES screenshot](https://github.com/MytkoEnko/helPES/blob/pes2020/img/screenshot.JPG)
 1. Open helPES.exe make sure everything is "green" in **Checks section**:
     - **Settings are ready** - each time you run the program your PES settings file will be backed up and replaced by the one provided by this program. When you done with the usage of program - press "Revert" button to revert to your original settings file
