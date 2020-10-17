@@ -10,7 +10,7 @@ helPES setup on Youtube:
 1. Open helPES.exe make sure everything is "green" in **Checks section**:
     - **Settings are ready** - each time you run the program your PES settings file will be backed up and replaced by the one provided by this program. When you done with the usage of program - press "Revert" button to revert to your original settings file
     - **Game path** - it should automatically detect your PES2020.exe file, if it doesn't - please select manually using the button.
-    - **Tesseract version** - it will check if tesseract executable is in PATH and print it's version. If it's not - please fix it first.
+    - **Tesseract version** - it will show tesseract version included in package.
 2. Configure **Settings**
     - **Send email** - if you select this and provide your email and sendgrid token - each time script completes it will send you an email with statistics, also when it fails - will take screenshot of game window, attach last 30 lines of detailed logs and send it to you. Use the **Test email** button to send yourself a test mail and make sure everything is working fine.
     - **Run on azure vm** - this only affects the way the machine is turned off after the program is failed/completed. If selected and all necessary information provided - instead of shutting down **deallcoate** call will be sent to Azure instance, so it will be correctly stopped and won't spend your funds.
